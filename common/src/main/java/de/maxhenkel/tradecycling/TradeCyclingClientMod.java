@@ -83,7 +83,7 @@ public abstract class TradeCyclingClientMod {
         }
 
         sendCycleTradesPacket();
-        mc.getSoundManager().play(SimpleSoundInstance.forUI(SoundEvents.UI_BUTTON_CLICK, 1F));
+        mc.getSoundManager().play(SimpleSoundInstance.forUI(SoundEvents.UI_BUTTON_CLICK));
     }
 
 }
