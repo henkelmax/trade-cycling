@@ -1,1 +1,1 @@
-- Fixed trade cycling button not showing on servers
+- Updated to 26.4
