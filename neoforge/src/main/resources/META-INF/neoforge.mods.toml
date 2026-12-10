@@ -8,7 +8,8 @@ version = "${mod_version}"
 displayName = "Trade Cycling"
 updateJSONURL = "https://update.maxhenkel.de/neoforge/trade_cycling"
 displayURL = "https://www.curseforge.com/minecraft/mc-mods/trade-cycling"
-bannerFile = "icon.png"
+logoFile = "icon.png"
+iconFile = "icon.png"
 authors = "Max Henkel"
 description = '''The trade cycling functionality from Easy Villagers.'''
 [[mixins]]
